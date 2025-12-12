@@ -24,7 +24,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # --user : Installe les packages dans l'espace utilisateur pour éviter les conflits
 # --no-cache-dir : Désactive le cache de pip pour réduire la taille de l'image
 COPY requirements.txt .
-RUN pip install --user --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 
 # Étape 4 : Image finale pour l'exécution de l'application
 # Utilise une nouvelle image Python légère pour réduire la taille et la surface d'attaque
@@ -33,11 +33,9 @@ FROM python:3.10-slim
 # Définit le répertoire de travail dans le conteneur final
 WORKDIR /app
 
-# Copie les dépendances Python installées depuis la phase de construction (builder)
-# Cela permet de ne garder que les fichiers nécessaires dans l'image finale
-COPY --from=builder /root/.local /root/.local
-# Ajoute le chemin des binaires Python au PATH pour que les commandes soient accessibles
-ENV PATH=/root/.local/bin:$PATH
+# Copie uniquement les dépendances nécessaires depuis le builder
+COPY --from=builder /usr/local/lib/python3.12/site-packages /usr/local/lib/python3.12/site-packages
+COPY --from=builder /usr/local/bin /usr/local/bin
 
 # Copie le code source de l'application dans le conteneur
 COPY app/ ./app/
