@@ -1,0 +1,117 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Installer / wheel / egg artefacts
+develop-eggs/
+downloads/
+eggs/
+parts/
+sdist/
+.installed.cfg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+pyvenv.cfg
+pip-selfcheck.json
+
+# PyInstaller
+*.spec
+*.manifest
+
+# Unit test / coverage / test caches
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Type checkers / language servers
+.mypy_cache/
+.pyre/
+stubs/
+
+# Django / Flask / web
+*.log
+local_settings.py
+instance/
+.webassets-cache
+
+# Sphinx documentation
+docs/_build/
+
+# IPython / Jupyter
+.ipynb_checkpoints
+
+# dotenv / secrets
+.env
+*.env
+
+# Celery
+celerybeat-schedule
+
+# Editor/IDE (PyCharm)
+.idea/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/mongoSettings.xml
+.idea/**/sonarlint/
+.idea/httpRequests
+.idea/caches/build_file_checksums.ser
+
+# JetBrains generated files
+*.iws
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc / build systems
+cmake-build-*/
+target/
+crashlytics.properties
+fabric.properties
+
+# Optional: VS Code
+.vscode/
+
+# Local project files you don't want to commit
+local_*.py
+secrets.txt
